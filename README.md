@@ -41,12 +41,12 @@ A coffee website that opens one bean as you scroll, then breaks into an iced cof
 <br>
 
 <a href="https://customeriq.abiaiqbal.workers.dev">
-  <img src="assets/customeriq.webp" width="100%" alt="CustomerIQ new design: 1,598 dots, one for each customer, move into best customers, seven groups and customers who went quiet">
+  <img src="assets/customeriq.webp" width="100%" alt="CustomerIQ in 3D Exploration mode: customer and revenue figures beside a sphere of woven threads that represents the customer base">
 </a>
 
 ### CustomerIQ
 
-Customer analytics that shows who your best customers are, who is drifting away and where the revenue comes from. The clip previews its new design, where every dot is one customer.
+Customer analytics that shows who your best customers are, who is drifting away and where the revenue comes from. An optional 3D mode turns the numbers into a guided tour.
 
 **[Live demo →](https://customeriq.abiaiqbal.workers.dev)**<br><sub>Read-only demo with synthetic data · Python, FastAPI, SQLite, React, TypeScript, three.js</sub>
 
