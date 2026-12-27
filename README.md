@@ -1,127 +1,102 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="A chrome and glass cube holding a glowing wireframe sphere, lit in electric blue and violet on a midnight background">
-</p>
-
-<h1 align="center">Abia Iqbal</h1>
-
-<p align="center">
-  <b>Web &amp; Automation Developer &nbsp;|&nbsp; Interactive Websites &nbsp;|&nbsp; Data Dashboards</b>
+  <img src="assets/banner.webp" width="100%" alt="Abia Iqbal, web and automation developer in Jordan, beside screenshots of her NOCTELLE, Habba, Space Studio and wedding invitation projects">
 </p>
 
 <p align="center">
-  <a href="https://abiaiqbal.netlify.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="https://customeriq.abiaiqbal.workers.dev">CustomerIQ demo</a> &nbsp;·&nbsp;
-  <a href="https://space-studio.abiaiqbal.workers.dev">Space Studio demo</a>
+  I design and build interactive websites, 3D web apps and data tools.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abia-iqbal-217283443/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:abiaiqbal56@gmail.com">abiaiqbal56@gmail.com</a>
+  <a href="https://abiaiqbal.netlify.app"><b>Portfolio</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/abia-iqbal-217283443/"><b>LinkedIn</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:abiaiqbal56@gmail.com"><b>Email</b></a>
 </p>
 
-<br>
-
-Hi, I'm Abia. I build interactive websites and data dashboards, and I like using automation to cut down on manual work.
-
-My recent projects include a customer analytics app with a FastAPI back end, SQL on SQLite and a React front end. There is also a 3D room designer that runs in the browser, an interactive wedding invitation, and a business analytics tool written in Python and Streamlit. I am still learning with every project. I care about honest numbers, careful data handling and pages that work well on a phone.
+<p align="center"><sub>Click any project to open it live.</sub></p>
 
 <br>
 
-## Skills and technologies
+<a href="https://noctelle.abiaiqbal.workers.dev">
+  <img src="assets/noctelle.webp" width="100%" alt="NOCTELLE website: a drop falls through violet smoke, splashes into dark water and a purple perfume bottle appears between two peonies">
+</a>
 
-These are the tools used in the projects below.
+### NOCTELLE
 
-| Area | Tools |
-|---|---|
-| **Frontend** | TypeScript, React, Vite, HTML, CSS, vanilla JavaScript |
-| **3D and motion** | three.js, React Three Fiber, GLSL shaders, GSAP, Canvas 2D, SVG |
-| **Backend and APIs** | Python, FastAPI, REST APIs, single-use login links |
-| **Data** | SQL, SQLite, pandas, Plotly, Excel (pivot tables, slicers) |
-| **Reports** | ReportLab (PDF), openpyxl (Excel) |
-| **Testing and delivery** | pytest, Playwright, Vercel, Render |
+A perfume website where scrolling plays the film: one drop falls, the smoke clears and the bottle appears. Four perfumes each have their own page.
+
+**[Live demo →](https://noctelle.abiaiqbal.workers.dev)**<br><sub>Design concept for a fictional brand · HTML, CSS, JavaScript, GSAP, Lenis</sub>
 
 <br>
 
-## Featured projects
+<a href="https://habba.abiaiqbal.workers.dev">
+  <img src="assets/habba.webp" width="100%" alt="Habba Coffee website: a large coffee bean cracks open on a sage green page and shows a jar of coffee inside">
+</a>
 
-### 01 · CustomerIQ: customer analytics and business intelligence
+### Habba Coffee
+
+A coffee website that opens one bean as you scroll. It continues into a full menu with search, drink options and a bag.
+
+**[Live demo →](https://habba.abiaiqbal.workers.dev)**<br><sub>Design concept for an imagined brand · HTML, CSS, JavaScript, Canvas, no libraries</sub>
+
+<br>
 
 <a href="https://customeriq.abiaiqbal.workers.dev">
-  <img src="assets/customeriq.jpg" width="100%" alt="CustomerIQ Executive Overview in 3D Exploration mode: revenue KPIs beside a rotating customer-base sculpture">
+  <img src="assets/customeriq.webp" width="100%" alt="CustomerIQ in 3D Exploration mode: customer and revenue figures beside a sphere of woven threads that represents the customer base">
 </a>
 
-You import a sales file, and it shows who your best customers are, who is drifting away and where the revenue comes from.
+### CustomerIQ
 
-- RFM segmentation, monthly cohort retention, revenue concentration and win-back lists
-- 24 documented, read-only SQL queries that run with the current filters
-- Import with column mapping and validation, plus a verified backup before every change
-- PDF, Excel and CSV exports, and an optional three.js "3D Exploration" tour with a 2D fallback
+Customer analytics that shows who your best customers are, who is drifting away and where the revenue comes from. An optional 3D mode turns the numbers into a guided tour.
 
-`Python` `FastAPI` `SQLite` `pandas` `React` `TypeScript` `three.js`
-
-**[Live demo](https://customeriq.abiaiqbal.workers.dev)**
-<br><sub>The demo is read-only and uses synthetic data.</sub>
+**[Live demo →](https://customeriq.abiaiqbal.workers.dev)**<br><sub>Read-only demo with synthetic data · Python, FastAPI, SQLite, React, TypeScript, three.js</sub>
 
 <br>
-
-### 02 · Space Studio: 3D desk and room designer
 
 <a href="https://space-studio.abiaiqbal.workers.dev">
-  <img src="assets/space-studio-demo.gif" width="100%" alt="Screen recording of a design being edited in Space Studio">
+  <img src="assets/space-studio.webp" width="100%" alt="Space Studio: a plant is dragged across a 3D desk setup, then the room lighting changes from golden hour to night">
 </a>
 
-You design a desk setup or a room in interactive 3D, right in the browser. There's no account, and designs are saved locally.
+### Space Studio
 
-- 148 procedurally modelled pieces, GLB/glTF import and a custom furniture builder
-- Lighting moods, materials, undo/redo and high-resolution PNG export
-- Phone and tablet layouts, reduced-motion support and a 2D floor-plan fallback without WebGL
+Design a room or a desk setup in 3D, right in the browser. Move the furniture, change the materials and light it for any time of day.
 
-`TypeScript` `React` `three.js` `React Three Fiber` `GSAP` `Vite`
-
-**[Live demo](https://space-studio.abiaiqbal.workers.dev)**
-<br><sub>The animation above is a screen recording. Open the live demo to try it in 3D.</sub>
+**[Live demo →](https://space-studio.abiaiqbal.workers.dev)**<br><sub>No account needed · TypeScript, React, three.js, React Three Fiber, GSAP</sub>
 
 <br>
 
-### 03 · BusinessPulse: local-first business analytics
+<a href="https://zara-and-ayaan.abiaiqbal.workers.dev">
+  <img src="assets/zara-ayaan.webp" width="100%" alt="Zara and Ayaan wedding invitation: a gold wax seal opens a green envelope, then gold rings, the couple's names and falling petals appear">
+</a>
 
-<img src="assets/businesspulse.jpg" width="100%" alt="BusinessPulse dashboard with net profit, revenue, expenses and margin cards and filters">
+### Zara & Ayaan
 
-This app turns sales and expense spreadsheets into traceable business insight. Everything runs on your own computer.
+A wedding invitation you open by tapping the wax seal. It works in English and Urdu, with the events, directions and calendar links inside.
 
-- Data-quality scoring and step-by-step, undoable cleaning on a separate copy of the file
-- KPIs with their formulas shown, period comparisons, anomalies and rule-based insights
-- Branded PDF and Excel reports, and light and dark themes
-
-`Python` `Streamlit` `pandas` `Plotly` `ReportLab` `pytest`
-
-**[Repository](https://github.com/abiaiqbal/BusinessPulse)** &nbsp;·&nbsp; Runs locally (no hosted demo)
+**[Live demo →](https://zara-and-ayaan.abiaiqbal.workers.dev)**<br><sub>Demo with an invented couple · HTML, CSS, JavaScript, Canvas, three.js</sub>
 
 <br>
 
-### 04 · Excel Sales Dashboard
+#### Also built
 
-<img src="assets/excel-dashboard.jpg" width="100%" alt="Excel executive summary dashboard with revenue and profit KPIs, monthly trend, top countries and slicers">
-
-A one-page profitability dashboard for a year of sales, built with pivot tables, pivot charts, slicers and a map chart.
-
-<br>
-
-### 05 · Zara & Ayaan: interactive wedding invitation
-
-<p align="center">
-  <img src="assets/wedding-envelope-green.jpg" width="260" alt="A green envelope closed with a gold wax seal, surrounded by dark red peonies">
-</p>
-
-This is a wedding invitation website you open by tapping the wax seal on a green envelope. It works in English and Urdu, with a countdown, event details and calendar links.
-
-`HTML` `CSS` `JavaScript` `three.js`
-
-<sub>This was made as a demo. The live demo is not available.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/businesspulse.jpg" width="100%" alt="BusinessPulse dashboard with profit, revenue, expenses and margin figures above a monthly trend chart">
+      <br><b>BusinessPulse</b><br>
+      Turns sales and expense spreadsheets into clear figures and reports. Runs on your own computer.
+      <br><sub>Python, Streamlit, pandas, Plotly</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/excel-dashboard.jpg" width="100%" alt="Excel sales dashboard with revenue and profit cards, monthly trend, top countries, a map and slicers">
+      <br><b>Excel Sales Dashboard</b><br>
+      One page that shows a year of sales by month, country and channel, with filters.
+      <br><sub>Excel, pivot tables, pivot charts, slicers</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
 <p align="center">
-  <img src="assets/core.gif" width="200" alt="Animated loop of the chrome and glass cube with a glowing wireframe sphere">
+  <sub>JavaScript · TypeScript · React · three.js · GSAP · Python · FastAPI · SQL · pandas · Excel</sub>
 </p>
