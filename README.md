@@ -40,20 +40,8 @@ A coffee website that opens one bean as you scroll, then breaks into an iced cof
 
 <br>
 
-<a href="https://customeriq.abiaiqbal.workers.dev">
-  <img src="assets/customeriq.webp" width="100%" alt="CustomerIQ in 3D Exploration mode: customer and revenue figures beside a sphere of woven threads that represents the customer base">
-</a>
-
-### CustomerIQ
-
-Customer analytics that shows who your best customers are, who is drifting away and where the revenue comes from. An optional 3D mode turns the numbers into a guided tour.
-
-**[Live demo →](https://customeriq.abiaiqbal.workers.dev)**<br><sub>Read-only demo with synthetic data · Python, FastAPI, SQLite, React, TypeScript, three.js</sub>
-
-<br>
-
 <a href="https://embrix.abiaiqbal.workers.dev">
-  <img src="assets/embrix.webp" width="100%" alt="Embrix restaurant menu: a guest orders a burger on a phone, the ticket appears on the kitchen screen, then the owner screen shows the sales go up">
+  <img src="assets/embrix.webp" width="100%" alt="Embrix restaurant website: a burger lights up behind the name, the menu scrolls past, a new ticket lands in the kitchen and the owner sees the sales">
 </a>
 
 ### Embrix
@@ -65,7 +53,7 @@ A restaurant menu that guests open on their phone. The order lands on the kitche
 <br>
 
 <a href="https://daylit.abiaiqbal.workers.dev">
-  <img src="assets/daylit.webp" width="100%" alt="Daylit skin clinic booking: a patient books a time on a phone, the visit appears on the clinic day, then the clinic reports are shown">
+  <img src="assets/daylit.webp" width="100%" alt="Daylit skin clinic website: a glass jar opens over rippling water, five products appear, then a new booking lights up on the clinic day and the reports follow">
 </a>
 
 ### Daylit
@@ -73,6 +61,18 @@ A restaurant menu that guests open on their phone. The order lands on the kitche
 Online booking for skin clinics. A patient picks a time in under a minute, and the visit appears on the clinic screen within seconds.
 
 **[Live demo →](https://daylit.abiaiqbal.workers.dev)**<br><sub>Demo with an invented clinic and patients · Cloudflare Workers, D1</sub>
+
+<br>
+
+<a href="https://customeriq.abiaiqbal.workers.dev">
+  <img src="assets/customeriq.webp" width="100%" alt="CustomerIQ in 3D Exploration mode: customer and revenue figures beside a sphere of woven threads that represents the customer base">
+</a>
+
+### CustomerIQ
+
+Customer analytics that shows who your best customers are, who is drifting away and where the revenue comes from. An optional 3D mode turns the numbers into a guided tour.
+
+**[Live demo →](https://customeriq.abiaiqbal.workers.dev)**<br><sub>Read-only demo with synthetic data · Python, FastAPI, SQLite, React, TypeScript, three.js</sub>
 
 <br>
 
