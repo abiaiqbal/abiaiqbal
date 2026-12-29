@@ -52,6 +52,30 @@ Customer analytics that shows who your best customers are, who is drifting away 
 
 <br>
 
+<a href="https://embrix.abiaiqbal.workers.dev">
+  <img src="assets/embrix.webp" width="100%" alt="Embrix restaurant menu: a guest orders a burger on a phone, the ticket appears on the kitchen screen, then the owner screen shows the sales go up">
+</a>
+
+### Embrix
+
+A restaurant menu that guests open on their phone. The order lands on the kitchen screen the same second, and the owner sees the sales grow.
+
+**[Live demo →](https://embrix.abiaiqbal.workers.dev)**<br><sub>Demo with an invented restaurant, no real orders or money · Cloudflare Workers, D1, Durable Objects</sub>
+
+<br>
+
+<a href="https://daylit.abiaiqbal.workers.dev">
+  <img src="assets/daylit.webp" width="100%" alt="Daylit skin clinic booking: a patient books a time on a phone, the visit appears on the clinic day, then the clinic reports are shown">
+</a>
+
+### Daylit
+
+Online booking for skin clinics. A patient picks a time in under a minute, and the visit appears on the clinic screen within seconds.
+
+**[Live demo →](https://daylit.abiaiqbal.workers.dev)**<br><sub>Demo with an invented clinic and patients · Cloudflare Workers, D1</sub>
+
+<br>
+
 <a href="https://space-studio.abiaiqbal.workers.dev">
   <img src="assets/space-studio.webp" width="100%" alt="Space Studio: a plant is dragged across a 3D desk setup, then the room lighting changes from golden hour to night">
 </a>
